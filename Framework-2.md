@@ -1,3 +1,5 @@
+## Einführung
+
 Das Framework muss für den Umstieg auf *Laminas* unabhängig von *Zend-Db* gemacht werden. Die existierende Implementation der Datenbankanbindung kann nicht einfach auf Laminas umgestellt werden. OPUS 4 nutzt Aspekte von Zend-Db im *Zend Framework 1*, die in späteren Version nicht mehr vorhanden sind. 
 
 Die Datenbankanbindung soll mit Doctrine neu umgesetzt werden. Dabei sollen die Erfahrungen der letzten 10 Jahr OPUS 4 Entwicklung einfließen, um die neue Implementation an vielen Stellen zu vereinfachen und an anderen flexibler zu gestalten. Laminas-Db wird nicht, verwendet, weil dort keine Weiterentwicklung mehr stattfindet und ein Umstieg auf Doctrine-DBAL empfohlen wird. 
@@ -11,6 +13,8 @@ Die Daten im OPUS 4 Framework lassen aufteilen.
 - Übersetzungen
 - XML-Cache
 - Properties
+
+## Datentypen
 
 ### Verwaltungsdaten
 
