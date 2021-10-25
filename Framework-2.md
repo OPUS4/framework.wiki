@@ -30,7 +30,7 @@ Das sind die Datenobjekte, die mit mehreren Dokumenten verknüpft sind, z.B. Liz
 
 ### Personen
 
-Personendaten sind ein Sonderfall, zum einen sollen sie wie Referenzdaten behandelt werden, so dass Dokumente mit bekannten Personen verknüpft sind, deren Daten zentral verwaltet werden können. Andererseits sind die Metadaten von Personen spezifisch zu einzelnen Dokumente, so sollen unterschiedliche Schreibweisen berücksichtigt werden. Hier muss überdacht werden was sinnvoll und machbar ist.
+Personendaten sind ein Sonderfall, zum einen sollen sie wie Referenzdaten behandelt werden, so dass Dokumente mit bekannten Personen verknüpft sind, deren Daten zentral verwaltet werden können. Andererseits sind die Metadaten von Personen spezifisch zu einzelnen Dokumente, so sollen zum Beispiel unterschiedliche Schreibweisen berücksichtigt werden. Hier muss überdacht werden was sinnvoll und machbar ist.
 
 ### Übersetzungen
 
